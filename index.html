@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050104">
+  <meta name="robots" content="noindex">
+  <title>من حبيبچ باتمانچ 🦇</title>
+
+  <!-- هذا اللي يطلع لما تدز الرابط بالواتساب أو الانستغرام.
+       إذا غيّرت اسم الـRepository، غيّر الرابطين جوّا. -->
+  <meta name="description" content="بمناسبة رأس السنة، إلى موج 🌹">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:title" content="من حبيبچ باتمانچ 🦇">
+  <meta property="og:description" content="بمناسبة رأس السنة، إلى موج 🌹">
+  <meta property="og:url" content="https://alisiq20-gif.github.io/mouj/">
+  <meta property="og:image" content="https://alisiq20-gif.github.io/mouj/cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌹</text></svg>">
+  <link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="باقة ورد وردية مكتوبة بحروف اسم موج"></canvas>
+
+  <!-- شاشة البداية -->
+  <button id="intro" type="button">
+    <span id="introName"></span>
+    <span id="introFrom"></span>
+    <span id="introHint"></span>
+  </button>
+
+  <!-- الكلام اللي يطلع فوق وجوّا الباقة -->
+  <p id="line" aria-live="polite"></p>
+  <p id="final"></p>
+
+  <!-- صورتكم (تطلع بس إذا كتبت اسمها بملف script.js) -->
+  <button id="photo" type="button" aria-label="كبّري الصورة" hidden><img id="photoImg" alt="صورتنا"></button>
+
+  <p id="hint"></p>
+  <div id="zoom" dir="ltr">
+    <button id="minus" type="button" aria-label="إبعاد">−</button>
+    <button id="plus" type="button" aria-label="تقريب">+</button>
+  </div>
+
+  <p id="fallback" hidden>متصفحچ ما يدعم العرض ثلاثي الأبعاد. جرّبي متصفح ثاني.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
